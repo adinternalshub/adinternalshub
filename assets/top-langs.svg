@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="195" viewBox="0 0 320 195">
+<text x="20" y="32" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;font-size:18px;font-weight:600" fill="#0f6cbd">Top languages</text>
+<clipPath id="bar"><rect x="20" y="50" width="280" height="8" rx="4"/></clipPath>
+<rect x="20.00" y="50" width="248.65" height="8" fill="#178600" clip-path="url(#bar)"/>
+<rect x="268.65" y="50" width="25.10" height="8" fill="#e34c26" clip-path="url(#bar)"/>
+<rect x="293.74" y="50" width="4.58" height="8" fill="#3f7ad6" clip-path="url(#bar)"/>
+<rect x="298.33" y="50" width="1.67" height="8" fill="#C1F12E" clip-path="url(#bar)"/>
+<circle cx="26" cy="84" r="5" fill="#178600"/>
+<text x="38" y="88" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;font-size:13px" fill="#8b949e">C# 88.8%</text>
+<circle cx="171" cy="84" r="5" fill="#e34c26"/>
+<text x="183" y="88" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;font-size:13px" fill="#8b949e">HTML 9.0%</text>
+<circle cx="26" cy="110" r="5" fill="#3f7ad6"/>
+<text x="38" y="114" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;font-size:13px" fill="#8b949e">PowerShell 1.6%</text>
+<circle cx="171" cy="110" r="5" fill="#C1F12E"/>
+<text x="183" y="114" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;font-size:13px" fill="#8b949e">Batchfile 0.6%</text>
+</svg>

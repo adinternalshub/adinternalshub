@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="195" viewBox="0 0 400 195">
+<text x="20" y="32" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;font-size:18px;font-weight:600" fill="#0f6cbd">adinternalshub's GitHub stats</text>
+<circle cx="26" cy="61" r="4" fill="#0f6cbd"/>
+<text x="40" y="66" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;font-size:14px" fill="#8b949e">Public repositories:</text>
+<text x="250" y="66" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;font-size:14px;font-weight:700" fill="#2f81f7">4</text>
+<circle cx="26" cy="83" r="4" fill="#0f6cbd"/>
+<text x="40" y="88" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;font-size:14px" fill="#8b949e">Total stars:</text>
+<text x="250" y="88" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;font-size:14px;font-weight:700" fill="#2f81f7">0</text>
+<circle cx="26" cy="105" r="4" fill="#0f6cbd"/>
+<text x="40" y="110" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;font-size:14px" fill="#8b949e">Total forks:</text>
+<text x="250" y="110" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;font-size:14px;font-weight:700" fill="#2f81f7">0</text>
+<circle cx="26" cy="127" r="4" fill="#0f6cbd"/>
+<text x="40" y="132" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;font-size:14px" fill="#8b949e">Commits:</text>
+<text x="250" y="132" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;font-size:14px;font-weight:700" fill="#2f81f7">10</text>
+<circle cx="26" cy="149" r="4" fill="#0f6cbd"/>
+<text x="40" y="154" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;font-size:14px" fill="#8b949e">Pull requests:</text>
+<text x="250" y="154" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;font-size:14px;font-weight:700" fill="#2f81f7">0</text>
+<circle cx="26" cy="171" r="4" fill="#0f6cbd"/>
+<text x="40" y="176" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;font-size:14px" fill="#8b949e">Followers:</text>
+<text x="250" y="176" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;font-size:14px;font-weight:700" fill="#2f81f7">0</text>
+</svg>
