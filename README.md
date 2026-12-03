@@ -25,9 +25,17 @@
 
 **_Advanced Active Directory Engineering — Internals, Protocols, Attack Paths, and Recovery_** — a deep engineering reference for the Windows Server 2025 era, written from the directory engineer's seat. *(Work in progress — not yet published.)*
 
-### 🛠️ Featured project
+### 🛠️ Tools I've built
 
-**[ADACLSizeAudit](https://github.com/adinternalshub/ADACLSizeAudit)** — proactively audits Active Directory security-descriptor (ACL) sizes against the 64 KB limit the directory enforces. Reads over LDAP only, writes nothing, and explains *why* each descriptor is large so objects can be fixed before writes to them start failing. A single self-contained .NET executable with an HTML dashboard, CSV export and JSON baseline tracking.
+Free, open-source (MIT) Windows tools for Active Directory engineers. Each one is a single executable that reads only, changes nothing and runs without elevation.
+
+| Tool | What it does |
+|---|---|
+| **[ADLens](https://github.com/adinternalshub/ADLens)** · *ADInternals Lens* | See inside Active Directory, safely: a domain-wide risk scan with fix commands, replication history (who changed what, where and when), a dSHeuristics explorer and flag decoders. GUI and command line, works on a smart-card PAW. |
+| **[ADLdapEventAnalyzer](https://github.com/adinternalshub/ADLdapEventAnalyzer)** | Finds every client that still binds to your domain controllers without signing, sealing or TLS, from the Directory Service event log, before you enforce LDAP signing and channel binding. |
+| **[ADACLSizeAudit](https://github.com/adinternalshub/ADACLSizeAudit)** | Audits security-descriptor (ACL) sizes against the 64 KB limit AD enforces and explains *why* each one is large, so objects can be fixed before writes to them start failing. HTML dashboard, CSV export and JSON baselines. |
+
+More tools and write-ups: **[adinternalshub.com/tools](https://adinternalshub.com/tools/)**.
 
 ### 🎓 Certifications
 
