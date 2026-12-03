@@ -1,0 +1,35 @@
+name: profile cards
+
+# Draws the "GitHub stats" and "Top languages" cards for the profile README
+# and saves them in assets/, so the README never depends on an outside server.
+on:
+  schedule:
+    - cron: '17 1 * * *'   # every day, 01:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths: [ '.github/workflows/profile-cards.yml' ]
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Draw the cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: adinternalshub
+        run: python3 .github/workflows/profile_cards.py
+
+      - name: Save the cards if they changed
+        run: |
+          git add assets/*.svg
+          if git diff --cached --quiet; then echo "No change."; exit 0; fi
+          git config user.name "adinternalshub"
+          git config user.email "jinishkg2016@gmail.com"
+          git commit -m "Update profile cards"
+          git push

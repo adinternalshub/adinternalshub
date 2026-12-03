@@ -51,8 +51,8 @@ Hands-on walk-throughs and protocol deep-dives on Active Directory internals, Wi
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adinternalshub&show_icons=true&hide_border=true&count_private=true&title_color=0f6cbd&icon_color=0f6cbd" alt="GitHub stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adinternalshub&layout=compact&hide_border=true&title_color=0f6cbd" alt="Top languages" height="165">
+  <img src="assets/github-stats.svg" alt="GitHub stats" height="165">
+  <img src="assets/top-langs.svg" alt="Top languages" height="165">
 </p>
 
 <p align="center"><i>Reach me via <a href="https://adinternalshub.com/">adinternalshub.com</a> or <a href="https://www.linkedin.com/in/jinish-kunjilikkattil-50620a167/">LinkedIn</a>.</i></p>
