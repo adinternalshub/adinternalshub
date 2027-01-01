@@ -40,6 +40,6 @@ jobs:
           git add assets/*.svg README.md
           if git diff --cached --quiet; then echo "No change."; exit 0; fi
           git config user.name "adinternalshub"
-          git config user.email "jinishkg2016@gmail.com"
+          git config user.email "support@adinternalshub.com"
           git commit -m "Update profile"
           git push
