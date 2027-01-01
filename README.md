@@ -27,13 +27,15 @@
 
 ### 🛠️ Tools I've built
 
-Free, open-source (MIT) Windows tools for Active Directory engineers. Each one is a single executable that reads only, changes nothing and runs without elevation.
+Free, open-source (MIT) Windows tools for Active Directory engineers. Each one is a single executable that starts without elevation. Most only read; a tool that can change settings says so on its project page.
 
-| Tool | What it does |
-|---|---|
-| **[ADLens](https://github.com/adinternalshub/ADLens)** · *ADInternals Lens* | See inside Active Directory, safely: a domain-wide risk scan with fix commands, replication history (who changed what, where and when), a dSHeuristics explorer and flag decoders. GUI and command line, works on a smart-card PAW. |
-| **[ADLdapEventAnalyzer](https://github.com/adinternalshub/ADLdapEventAnalyzer)** | Finds every client that still binds to your domain controllers without signing, sealing or TLS, from the Directory Service event log, before you enforce LDAP signing and channel binding. |
-| **[ADACLSizeAudit](https://github.com/adinternalshub/ADACLSizeAudit)** | Audits security-descriptor (ACL) sizes against the 64 KB limit AD enforces and explains *why* each one is large, so objects can be fixed before writes to them start failing. HTML dashboard, CSV export and JSON baselines. |
+<!-- tools:start (this table is updated automatically, see .github/workflows/profile_tools.py) -->
+| Tool | What it does | Latest |
+|---|---|---|
+| **[ADLens](https://github.com/adinternalshub/ADLens)** · *ADInternals Lens* | See inside Active Directory, safely: a domain-wide risk scan with fix commands, replication history (who changed what, where and when), a dSHeuristics explorer and flag decoders. GUI and command line, works on a smart-card PAW. | [v1.2.1](https://github.com/adinternalshub/ADLens/releases/tag/v1.2.1) |
+| **[ADLdapEventAnalyzer](https://github.com/adinternalshub/ADLdapEventAnalyzer)** | Finds every client that still binds to your domain controllers without signing, sealing or TLS, from the Directory Service event log, before you enforce LDAP signing and channel binding. | [v1.0.1](https://github.com/adinternalshub/ADLdapEventAnalyzer/releases/tag/v1.0.1) |
+| **[ADACLSizeAudit](https://github.com/adinternalshub/ADACLSizeAudit)** | Audits security-descriptor (ACL) sizes against the 64 KB limit AD enforces and explains *why* each one is large, so objects can be fixed before writes to them start failing. HTML dashboard, CSV export and JSON baselines. | [v2.0.3](https://github.com/adinternalshub/ADACLSizeAudit/releases/tag/v2.0.3) |
+<!-- tools:end -->
 
 More tools and write-ups: **[adinternalshub.com/tools](https://adinternalshub.com/tools/)**.
 
